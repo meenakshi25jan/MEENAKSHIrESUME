@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name - Personal Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      scroll-behavior: smooth;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+    nav {
+      background: #004080;
+      color: white;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 1rem 1.2rem;
+      text-decoration: none;
+      display: inline-block;
+    }
+    nav a:hover {
+      background: #003366;
+    }
+    header, section {
+      padding: 100px 20px 60px 20px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 60px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    header h1 {
+      margin-top: 0;
+      color: #004080;
+    }
+    section h2 {
+      border-bottom: 2px solid #004080;
+      padding-bottom: 10px;
+      margin-top: 0;
+      color: #004080;
+    }
+    #gallery img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+    form label {
+      display: block;
+      margin-top: 10px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+    form button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background-color: #004080;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    form button:hover {
+      background-color: #003366;
+    }
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      nav a {
+        padding: 10px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#introduction">Introduction</a>
+  <a href="#about">About</a>
+  <a href="#meena">Meena</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#github">GitHub</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header id="introduction">
+  <h1>Your Name</h1>
+  <p>Welcome to my personal website! I am passionate about [your interests].</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Write a brief biography here including your background, education, and interests.</p>
+</section>
+
+<section id="meena">
+  <h2>Meenakshi Kalia</h2>
+  <p>Meenakshi Kalia is an experienced Java Technical Architect with over 15 years of expertise in designing enterprise solutions. Her core strengths include Java, Spring Boot, REST APIs, and microservices architecture. She has deep experience in cloud-native development using AWS, GCP, and Azure, along with CI/CD automation leveraging Docker and Kubernetes.</p>
+  <p>She has led architectural roles at organizations like Wipro Technologies, managing large-scale microservices platforms deployed on AWS. Her work spans full-stack integration with Angular, data modeling for relational and NoSQL databases, and implementing caching strategies such as Redis. Additionally, Meenakshi has driven AI/ML-enabled solutions, integrating NLP and recommendation systems into Java backends.</p>
+  <p><b>Certifications and key skills:</b></p>
+  <ul>
+    <li>Google Cloud Architect</li>
+    <li>TOGAF</li>
+    <li>Scrum certifications</li>
+    <li>Strong leadership, mentoring, and stakeholder collaboration skills</li>
+  </ul>
+  <p>Meenakshi is passionate about building responsible technology that supports society and embraces digital transformation. She aligns with organizations focusing on innovative and scalable secure platforms.</p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/meenakshi-kalia-5145a721" target="_blank">linkedin.com/in/meenakshi-kalia-5145a721</a></p>
+</section>
+
+<section id="achievements">
+  <h2>Achievements</h2>
+  <ul>
+    <li>Achievement 1 - Description</li>
+    <li>Achievement 2 - Description</li>
+    <li>Achievement 3 - Description</li>
+  </ul>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <img src="https://via.placeholder.com/800x400" alt="Gallery image 1" />
+  <img src="https://via.placeholder.com/800x400" alt="Gallery image 2" />
+</section>
+
+<section id="github">
+  <h2>GitHub</h2>
+  <p>Check out my projects and code repositories on GitHub:</p>
+  <p><a href="https://github.com/your-github-username" target="_blank">https://github.com/your-github-username</a></p>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Your name" required />
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Your email" required />
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+</body>
+</html>
